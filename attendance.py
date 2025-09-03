@@ -35,7 +35,6 @@ def mark_present(student_ids):
         if sid in attendance:
             if today not in attendance[sid]["present_days"]:
                 attendance[sid]["present_days"].append(today)
-            # Optional: Remove from absent if mistakenly marked
             if today in attendance[sid]["absent_days"]:
                 attendance[sid]["absent_days"].remove(today)
         else:
